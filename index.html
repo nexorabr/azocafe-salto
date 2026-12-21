@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Azo Café · Salto-SP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Chivo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--cafe:#1a120d;--grao:#2b1c14;--lar:#e8862a;--larE:#8a4a0c;--creme:#f6eddf;--vinho:#5e2420;--sec:#d9c9b2}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 Chivo,sans-serif;background:var(--creme);color:var(--cafe)}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+h1,h2,h3{font-family:'Yeseva One',serif;font-weight:400;line-height:1.02}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.rot{font:700 12px/1 Chivo;letter-spacing:.18em;text-transform:uppercase;color:var(--larE)}
+.hero .rot,.dep .rot,.esc .rot{color:var(--lar)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--lar);color:var(--cafe);font-weight:700;text-decoration:none;border-radius:4px;border:2px solid var(--lar)}
+.btn.o{background:transparent;color:var(--creme);border-color:var(--creme)}
+nav{position:absolute;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px 20px}
+.logo{display:flex;align-items:center;gap:10px;font:400 22px 'Yeseva One';color:var(--creme);text-decoration:none}
+.logo svg{width:38px;height:38px}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+.hero{background:var(--cafe);color:var(--creme);padding:0;display:grid;grid-template-columns:minmax(0,1fr);position:relative}
+.hero .ph{aspect-ratio:4/3.1;overflow:hidden}.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px 20px 56px}
+.hero h1{font-size:clamp(46px,13vw,104px);margin:14px 0 18px}.hero h1 em{font-style:normal;color:var(--lar)}
+.hero p{max-width:30em;color:#e6d8c3;margin-bottom:26px}.bt{display:flex;gap:12px;flex-wrap:wrap}
+.anel{position:absolute;width:260px;height:260px;border:22px solid var(--lar);border-radius:50%;right:-90px;top:48%;opacity:.9;pointer-events:none}
+.faixa{background:var(--lar);padding:22px 0}.faixa .w{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.faixa b{font:400 56px/1 'Yeseva One'}.faixa span{font-weight:500;max-width:22em}
+.vit .ca{display:grid;gap:26px;margin-top:34px}
+.card{background:#fff8ec;border:2px solid var(--cafe);box-shadow:8px 8px 0 var(--cafe)}
+.card .pic{aspect-ratio:4/4.2;background:var(--sec)}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:20px 22px 24px}.n{font:400 14px 'Yeseva One';color:var(--larE)}
+.card h3{font-size:30px;margin:6px 0 8px}.card p{margin-bottom:16px}
+.peca{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:var(--cafe);color:var(--creme);font-weight:700;text-decoration:none}
+h2{font-size:clamp(36px,9vw,64px);margin:12px 0 0}
+.esc{background:var(--grao);color:var(--creme)}
+.casa .g{display:grid;gap:28px;margin-top:34px}.casa .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.casa p{color:#e6d8c3;margin-top:14px}
+.frase{background:var(--vinho);color:var(--creme);text-align:center;padding:84px 0}
+.frase p{font:400 clamp(30px,8vw,56px)/1.12 'Yeseva One';max-width:16em;margin:0 auto}
+.gal .gg{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1.15}.gal .l{grid-column:1/-1}.gal .l img{aspect-ratio:16/10}
+.dep{background:var(--cafe);color:var(--creme)}.dep .rs{display:grid;gap:18px;margin-top:30px}
+.rev{border:2px solid var(--lar);padding:26px 24px}.st{color:var(--lar);letter-spacing:.2em;font-size:20px}
+.rev blockquote{margin:12px 0 14px;font-size:18px}.rev figcaption{font-weight:700;color:var(--lar)}
+.ped form{margin-top:28px;background:#fff8ec;border:2px solid var(--cafe);padding:26px 22px;box-shadow:8px 8px 0 var(--lar)}
+fieldset{border:0;padding:0;display:grid;gap:10px}legend{font:400 24px 'Yeseva One';margin-bottom:14px}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 16px;border:2px solid var(--cafe);background:var(--creme);font-weight:500}
+.ped label:has(input[type=checkbox]:checked){background:var(--cafe);color:var(--creme)}
+.ped label:has(:focus-visible){outline:3px solid var(--lar);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--cafe);padding:0 14px;background:#fff;font:inherit;margin:8px 0 18px;display:block}
+[data-msg]{background:var(--creme);border-left:6px solid var(--lar);padding:14px 16px;margin-bottom:18px;font-size:16px}
+details{border-bottom:2px solid var(--cafe)}summary{font:400 21px 'Yeseva One'}details p{padding:0 0 20px;max-width:40em}
+.hor .g{display:grid;gap:30px;margin-top:30px}.hor table{width:100%;border-collapse:collapse}.hor td{padding:12px 0;border-bottom:1px solid #5a4636}.hor td:last-child{text-align:right;font-weight:700;color:var(--lar)}
+.hor address{font-style:normal;font-size:20px;margin-bottom:20px}
+footer{background:var(--cafe);color:#cdbba2;padding:28px 0 120px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s;box-shadow:0 8px 24px #0006}.fixo.on{transform:none}
+@media(min-width:900px){
+ section{padding:112px 0}
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:100vh}
+ .hero .ph{order:2;aspect-ratio:auto}.hero .tx{padding:130px 56px 80px max(20px,calc((100vw - 1120px)/2));align-self:center}
+ .anel{right:auto;left:calc(46% - 130px);top:auto;bottom:60px}
+ .vit .ca{grid-template-columns:repeat(6,1fr)}.card{grid-column:span 2}.card:nth-child(4){grid-column:2/span 2}.card:nth-child(5){grid-column:4/span 2}
+ .casa .g{grid-template-columns:1.3fr 1fr;align-items:center}
+ .gal .gg{grid-template-columns:repeat(4,1fr)}.gal .l{grid-column:span 2}
+ .dep .rs{grid-template-columns:1fr 1fr}.hor .g{grid-template-columns:1fr 1fr}.fixo{display:none}
+}
+</style></head><body>
+<nav><a class="logo" href="#"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="#e8862a" stroke-width="5"/></svg>Azo Café</a><a data-btn class="btn" data-botao-topo href="#pedido">Montar pedido</a></nav>
+<header class="hero"><div class="ph"><img src="img/hero.jpg" alt="Cappuccino com arte na espuma e tortinha servidos na mesa"></div>
+<div class="tx"><div class="rot" data-abre="0">Cafeteria · Salto-SP</div><h1 data-abre="1">Café com <em>foco</em> em café.</h1><p data-abre="2">Cafés, doces, pão de queijo e coxinha na Av. Dom Pedro II, 701, no Centro de Salto. Veja o que tem na vitrine e peça pelo WhatsApp.</p>
+<div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn" href="https://wa.me/5511955511206?text=Oi%2C%20Azo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn o" href="#vitrine">Ver a vitrine</a></div></div></header>
+<div class="faixa"><div class="w"><b>4,9</b><span>nota no Google, com 576 avaliações de quem já passou por lá.</span></div></div>
+<section class="vit" id="vitrine"><div class="w"><div class="rot">Da vitrine</div><h2>Peça o que<br>está na mesa.</h2>
+<div class="ca"><article class="card" data-entra="foto"><div class="pic"><img src="img/frappe.jpg" alt="Frappé" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Frappé</h3><p>Chantilly e calda de chocolate no copo com a marca da casa.</p><a data-btn class="peca" href="https://wa.me/5511955511206?text=Oi%2C%20Azo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20um%20frapp%C3%A9.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/pao.jpg" alt="Pão de queijo com catupiry" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Pão de queijo com catupiry</h3><p>Quentinho, servido no papel com a marca da casa.</p><a data-btn class="peca" href="https://wa.me/5511955511206?text=Oi%2C%20Azo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20p%C3%A3o%20de%20queijo%20com%20catupiry.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/capp.jpg" alt="Cappuccino" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Cappuccino</h3><p>Com arte na espuma, na xícara com pires laranja.</p><a data-btn class="peca" href="https://wa.me/5511955511206?text=Oi%2C%20Azo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20um%20cappuccino.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café coado" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Café coado</h3><p>Servido na xícara de porcelana, do jeito simples.</p><a data-btn class="peca" href="https://wa.me/5511955511206?text=Oi%2C%20Azo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Torta do dia" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Torta do dia</h3><p>Fatia de torta com cobertura, para acompanhar o café.</p><a data-btn class="peca" href="https://wa.me/5511955511206?text=Oi%2C%20Azo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20tortas%20de%20hoje%20e%20os%20valores." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="esc casa"><div class="w"><div class="rot">A casa</div><h2>Entre, sente<br>e peça no tablet.</h2><div class="g"><div data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão do Azo Café com mesas de madeira e lâmpadas penduradas" loading="lazy"></div></div>
+<div><p>Salão de mesas de madeira, lâmpadas penduradas e uma silhueta pintada na parede. Uma cliente conta que o pedido é feito por tablet, e que a xícara do cappuccino é generosa.</p><p>Fica na Av. Dom Pedro II, 701, Centro.</p></div></div></div></section>
+<section class="frase"><div class="w"><p data-palavras>Dos cafés aos doces, quem passa pelo Azo conta que volta.</p></div></section>
+<section class="gal"><div class="w"><div class="rot">Por dentro e por fora</div><h2>Um pouco<br>do Azo.</h2><div class="gg">
+<div class="l" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada do Azo Café com letreiro redondo" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/xicara.jpg" alt="Cappuccino visto de cima" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/tortinha.jpg" alt="Tortinha com cobertura" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/luzes.jpg" alt="Lâmpadas do salão" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/letreiro.jpg" alt="Letreiro redondo do Azo Café" loading="lazy"></div></div></div></div></section>
+<section class="dep"><div class="w"><div class="rot">Quem deu 5 estrelas</div><h2>O que dizem<br>no Google.</h2><div class="rs"><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Melhor café da região. Os doces são maravilhosos, principalmente os bolos. São poucos os cafés da região que tem um foco em CAFÉ. As seleções e variedades da curadoria do azo são sempre surpreendentes e exploram muito bem todas as regiões do Brasil. Recomendo fielmente.</blockquote><figcaption>Matheus F. · no Google</figcaption></figure><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Esse lugar tem, sem dúvidas, a melhor coxinha que já comi! E como apreciadora de café, também sou fã dos cafés de lá. Tudo muito gostoso e o atendimento é excelente.</blockquote><figcaption>Genicéia C. · no Google</figcaption></figure><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Eu amo o pão de queijo com catupiry, os cafés. E a tortinha de amora com pistache é divina. O atendimento sempre de qualidade, assim como a higiene. Recomendo muito!!!</blockquote><figcaption>Ana Claudia M. · no Google</figcaption></figure><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Excelente. A tortinha de amora é magnífica! E me surpreendi com a xícara do capuccino; em muitos lugares é bem pequena, porém aqui é bem generosa. Gostei também de o pedido ser feito via tablet, achei prático e eficiente.</blockquote><figcaption>Denise P. · no Google</figcaption></figure></div></div></section>
+<section class="ped" id="pedido"><div class="w"><div class="rot">Monte o pedido</div><h2>O que vai hoje?</h2>
+<form data-pedido="5511955511206" data-oi="Oi, Azo Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Marque o que quer</legend><label><input type="checkbox" value="frappé">Frappé</label><label><input type="checkbox" value="pão de queijo com catupiry" checked>Pão de queijo com catupiry</label><label><input type="checkbox" value="cappuccino">Cappuccino</label><label><input type="checkbox" value="café coado">Café coado</label><label><input type="checkbox" value="torta">Torta</label></fieldset>
+<label for="det" style="display:block;margin-top:18px;font-weight:700">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Azo Café! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5511955511206" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><div class="rot">Dúvidas</div><h2>Antes de pedir.</h2><div style="margin-top:28px">
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no formulário acima e toque em enviar: a mensagem já vai pronta para o WhatsApp da casa.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sexta, das 9h30 às 19h. Sábado, das 9h30 às 17h. Domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>Av. Dom Pedro II, 701, Centro, Salto-SP.</p></details></div></div></section>
+<section class="esc hor"><div class="w"><div class="rot">Horário e endereço</div><h2>Venha tomar<br>um café.</h2><div class="g"><table><tr><td>Segunda a sexta</td><td>9h30 – 19h</td></tr><tr><td>Sábado</td><td>9h30 – 17h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+<div><address>Av. Dom Pedro II, 701<br>Centro, Salto-SP<br>13320-240</address><a data-btn class="btn" href="https://wa.me/5511955511206?text=Oi%2C%20Azo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></div></section>
+<footer><div class="w">Azo Café · Av. Dom Pedro II, 701, Salto-SP</div></footer>
+<a data-btn class="btn fixo" href="https://wa.me/5511955511206?text=Oi%2C%20Azo%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>(function(){var f=document.querySelector('.fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script></body></html>
